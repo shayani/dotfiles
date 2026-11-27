@@ -30,6 +30,11 @@ Host home2
     User shayani
     Port 22
 
+Host cloud1 100.73.114.97
+    HostName cloud1.eland-neon.ts.net
+    User shayani
+    Port 22
+
 Match all
   Include ~/.ssh/codespaces
 
